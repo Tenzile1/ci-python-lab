@@ -11,3 +11,5 @@ def divide(a: float, b: float) -> float:
     if b == 0:
         raise ValueError("Sıfıra bölmək olmaz")
     return a / b
+def power(a: float, b: float) -> float:
+    return a ** b
